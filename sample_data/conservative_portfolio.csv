@@ -1,0 +1,7 @@
+ticker,name,weight,shares,price,instrument_type,sector
+AGG,iShares Core US Aggregate Bond ETF,0.35,200,96.50,bond,Fixed Income
+TIP,iShares TIPS Bond ETF,0.15,80,106.20,bond,Inflation-Protected
+VTI,Vanguard Total Stock Market ETF,0.25,50,241.80,etf,Diversified
+VXUS,Vanguard Total International Stock ETF,0.10,100,59.40,etf,International
+GLD,SPDR Gold Shares,0.10,30,192.30,commodity,Commodities
+CASH,Cash & Equivalents,0.05,1,2500.00,cash,Cash

@@ -1,0 +1,16 @@
+﻿venv/
+.env
+__pycache__/
+*.pyc
+*.db
+.ipynb_checkpoints/
+data/raw/
+outputs/
+*.pdf
+*.png
+node_modules/
+dist/
+.env
+__pycache__/
+*.pyc
+.next/

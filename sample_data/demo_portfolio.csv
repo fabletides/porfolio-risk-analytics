@@ -1,0 +1,8 @@
+ticker,name,weight,shares,price,instrument_type,sector
+AAPL,Apple Inc.,0.18,47,189.50,equity,Technology
+MSFT,Microsoft Corp.,0.15,18,415.20,equity,Technology
+BND,Vanguard Total Bond ETF,0.20,136,73.40,bond,Fixed Income
+GLD,SPDR Gold Shares,0.08,21,192.30,commodity,Commodities
+SPY,SPDR S&P 500 ETF,0.22,22,502.10,etf,Diversified
+QQQ,Invesco QQQ Trust,0.10,11,441.30,etf,Technology
+VNQ,Vanguard Real Estate ETF,0.07,42,82.50,reit,Real Estate
